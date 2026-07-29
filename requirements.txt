@@ -1,0 +1,5 @@
+pymupdf
+groq
+openpyxl
+Pillow
+python-dotenv
